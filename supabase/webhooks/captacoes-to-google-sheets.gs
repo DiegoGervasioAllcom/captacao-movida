@@ -166,7 +166,7 @@ const PLANILHA_ERROS = PLANILHAS.everton;
 // caia direto no log de erro). A planilha do William foi descontinuada (ver
 // PLANILHA_ERROS acima); Radial Leste e Sao Miguel Paulista, que eram dela,
 // foram para nayara e wesley. Katia, Nayara, Ana Beatriz e Andre sao
-// planilhas novas. "Venda ao Condutor" ficou de fora (nao e loja fisica). "CS Sao
+// planilhas novas. "Venda ao Condutor" (nao e loja fisica) vai para lojaWeb (ver fim do mapa). "CS Sao
 // Paulo Vila Ema" nao e loja do portal (ver loja.ts), mas tem entrada abaixo em
 // nayara, como no quadro da apresentacao.
 const LOJA_PARA_PLANILHA = normalizarChavesDoMapa({
@@ -263,6 +263,11 @@ const LOJA_PARA_PLANILHA = normalizarChavesDoMapa({
   'Nacoes Unidas': 'andre', // NOVA
 
   'Loja Web': 'lojaWeb',
+  // Venda ao Condutor (nao e loja fisica): decisao do time em 03/12/2026 -
+  // vai para a mesma planilha da Loja Web. As duas grafias cobrem o nome
+  // que vem das planilhas da Movida e o do ViaNuvem.
+  'Venda Condutor': 'lojaWeb',
+  'Venda ao Condutor': 'lojaWeb',
 });
 
 function doPost(e) {
